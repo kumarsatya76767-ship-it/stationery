@@ -63,9 +63,15 @@ export default function ProductCard({ product }: ProductCardProps) {
         const { latitude, longitude } = position.coords;
         let deliveryCost = 0;
         let deliveryMethod = "Store Pickup";
+
         if (deliveryOption === 'standard') {
-          deliveryCost = 30;
-          deliveryMethod = "Standard Delivery";
+          if (product.price >= 399) {
+            deliveryCost = 0;
+            deliveryMethod = "Standard Delivery (Free)";
+          } else {
+            deliveryCost = 30;
+            deliveryMethod = "Standard Delivery";
+          }
         } else if (deliveryOption === 'urgent') {
           deliveryCost = 50;
           deliveryMethod = "Urgent Delivery";
@@ -150,7 +156,9 @@ Location: https://www.google.com/maps?q=${latitude},${longitude}`;
                 <Bike className="h-6 w-6 text-primary" />
                 <div className="flex-grow">
                   <p className="font-semibold">Standard Delivery</p>
-                  <p className="text-sm text-muted-foreground">+ ₹30</p>
+                  <p className="text-sm text-muted-foreground">
+                    {product.price >= 399 ? 'Free (on orders over ₹399)' : '+ ₹30'}
+                  </p>
                 </div>
                 <RadioGroupItem value="standard" id="standard" />
               </Label>
