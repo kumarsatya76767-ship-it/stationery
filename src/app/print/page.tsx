@@ -12,7 +12,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Checkbox } from '@/components/ui/checkbox';
 import { useToast } from '@/hooks/use-toast';
-import { Loader2, UploadCloud, Camera, User, Printer } from 'lucide-react';
+import { Loader2, UploadCloud, Camera, Printer } from 'lucide-react';
 import { useAuth } from '@/context/auth-context';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
@@ -80,7 +80,7 @@ export default function PrintAndPhotoPage() {
       description: 'Your print job has been sent. We will contact you shortly.',
     });
 
-    const message = `New Print Order from Sector 73 Stationery Hub!
+    const message = `New Print Order from Future Bright Stationery!
 
 File: ${printFileName}
 Copies: ${values.copies}
@@ -117,7 +117,7 @@ Email: ${user.email}`;
       description: 'Your passport photo order has been sent.',
     });
 
-    const message = `New Passport Photo Order from Sector 73 Stationery Hub!
+    const message = `New Passport Photo Order from Future Bright Stationery!
 
 Photo File: ${passportFileName}
 Number of Sets (6 photos each): ${values.sets}

@@ -10,7 +10,7 @@ export default function AuthLayout({ children }: { children: ReactNode }) {
             <div className="inline-block">
                 <BookMarked className="h-12 w-12 text-primary" />
             </div>
-            <h1 className="font-headline text-3xl font-bold mt-4">Sector 73 Stationery</h1>
+            <h1 className="font-headline text-3xl font-bold mt-4">Future Bright Stationery</h1>
             <p className="text-muted-foreground">Your local supply store</p>
         </div>
         {children}

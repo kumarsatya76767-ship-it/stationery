@@ -10,7 +10,7 @@ export default function Footer() {
             <Link href="/" className="flex items-center gap-2 mb-4">
                 <BookMarked className="h-8 w-8 text-primary" />
                 <span className="font-headline text-2xl font-bold">
-                  Sector 73 Stationery
+                  Future Bright Stationery
                 </span>
             </Link>
             <p className="text-sm text-muted-foreground text-center md:text-left">Your local one-stop shop for all stationery needs.</p>
@@ -44,7 +44,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="border-t mt-8 pt-6 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Sector 73 Stationery Hub. All Rights Reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Future Bright Stationery. All Rights Reserved.</p>
         </div>
       </div>
     </footer>

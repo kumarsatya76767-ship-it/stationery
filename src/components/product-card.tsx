@@ -37,7 +37,7 @@ export default function ProductCard({ product }: ProductCardProps) {
     navigator.geolocation.getCurrentPosition(
       (position) => {
         const { latitude, longitude } = position.coords;
-        const message = `New Order from Sector 73 Stationery Hub!
+        const message = `New Order from Future Bright Stationery!
         
 Product: ${product.name}
 Price: ₹${product.price}

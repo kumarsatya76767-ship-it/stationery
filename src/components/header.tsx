@@ -34,7 +34,7 @@ export default function Header() {
           <Link href="/" className="flex items-center gap-2">
             <BookMarked className="h-8 w-8 text-primary" />
             <span className="font-headline text-2xl font-bold text-primary-foreground">
-              Sector 73 Stationery
+              Future Bright Stationery
             </span>
           </Link>
 

@@ -6,8 +6,8 @@ import Footer from '@/components/footer';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Sector 73 Stationery Hub',
-  description: 'Your one-stop shop for all stationery needs in Sector 73.',
+  title: 'Future Bright Stationery',
+  description: 'Your one-stop shop for all stationery needs.',
 };
 
 export default function RootLayout({
