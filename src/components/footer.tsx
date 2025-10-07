@@ -1,4 +1,4 @@
-import { BookMarked, Mail, Phone, ShoppingCart } from 'lucide-react';
+import { BookMarked, Mail, Phone, ShoppingCart, Printer } from 'lucide-react';
 import Link from 'next/link';
 
 export default function Footer() {
@@ -20,8 +20,8 @@ export default function Footer() {
             <h3 className="font-headline text-lg font-semibold mb-4 text-center md:text-left">Contact Us</h3>
             <ul className="space-y-2 text-sm text-muted-foreground text-center md:text-left">
               <li className="flex items-center gap-2 justify-center md:justify-start">
-                <Mail className="h-4 w-4" />
-                <span>kumarsatya76767@gmail.com</span>
+                <Printer className="h-4 w-4" />
+                <Link href="/print" className="hover:text-primary transition-colors">Order Prints</Link>
               </li>
               <li className="flex items-center gap-2 justify-center md:justify-start">
                 <Phone className="h-4 w-4" />
