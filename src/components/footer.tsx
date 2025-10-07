@@ -1,4 +1,4 @@
-import { BookMarked, Mail, Phone, ShoppingCart, Printer } from 'lucide-react';
+import { BookMarked, Mail, Phone, ShoppingCart, Printer, Camera } from 'lucide-react';
 import Link from 'next/link';
 
 export default function Footer() {
@@ -21,7 +21,11 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-muted-foreground text-center md:text-left">
               <li className="flex items-center gap-2 justify-center md:justify-start">
                 <Printer className="h-4 w-4" />
-                <Link href="/print" className="hover:text-primary transition-colors">Order Prints</Link>
+                <Link href="/print" className="hover:text-primary transition-colors">Printing Services</Link>
+              </li>
+              <li className="flex items-center gap-2 justify-center md:justify-start">
+                <Camera className="h-4 w-4" />
+                <Link href="/print?tab=passport" className="hover:text-primary transition-colors">Passport Photos</Link>
               </li>
               <li className="flex items-center gap-2 justify-center md:justify-start">
                 <Phone className="h-4 w-4" />

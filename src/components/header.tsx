@@ -12,7 +12,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { BookMarked, LogIn, User as UserIcon, Shield, LogOut, Printer } from 'lucide-react';
+import { BookMarked, LogIn, User as UserIcon, Shield, LogOut, Printer, Camera } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 
 export default function Header() {
@@ -44,7 +44,7 @@ export default function Header() {
                 Home
               </Link>
               <Link href="/print" className="text-sm font-medium hover:text-primary transition-colors flex items-center gap-1">
-                <Printer className="h-4 w-4" /> Print
+                <Printer className="h-4 w-4" /> Services
               </Link>
             </nav>
 
