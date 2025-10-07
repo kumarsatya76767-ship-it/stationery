@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A stylish arrangement of stationery items on a desk.",
+      "imageUrl": "https://picsum.photos/seed/hero42/500/300",
+      "imageHint": "stationery desk"
+    },
+    {
+      "id": "notebook",
+      "description": "A classic spiral-bound notebook.",
+      "imageUrl": "https://images.unsplash.com/photo-1612367980327-7454a7276aa7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxub3RlYm9va3xlbnwwfHx8fDE3NTk3NzA1NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "notebook"
+    },
+    {
+      "id": "gel-pens",
+      "description": "A set of colorful gel pens.",
+      "imageUrl": "https://picsum.photos/seed/pens2/400/300",
+      "imageHint": "colored pens"
+    },
+    {
+      "id": "stapler",
+      "description": "A sturdy office stapler.",
+      "imageUrl": "https://picsum.photos/seed/stapler3/400/300",
+      "imageHint": "stapler"
+    },
+    {
+      "id": "highlighters",
+      "description": "A pack of bright highlighters.",
+      "imageUrl": "https://picsum.photos/seed/highlighter4/400/300",
+      "imageHint": "highlighters"
+    },
+    {
+      "id": "printing-service",
+      "description": "A printer in action, representing printing services.",
+      "imageUrl": "https://picsum.photos/seed/printer5/400/300",
+      "imageHint": "document printing"
+    },
+    {
+      "id": "passport-photo",
+      "description": "A camera and passport, representing passport photo services.",
+      "imageUrl": "https://picsum.photos/seed/passport6/400/300",
+      "imageHint": "passport photo"
+    },
+    {
+      "id": "sticky-notes",
+      "description": "Colorful sticky notes.",
+      "imageUrl": "https://picsum.photos/seed/stickynotes7/400/300",
+      "imageHint": "sticky notes"
+    },
+    {
+      "id": "scissors",
+      "description": "A pair of sharp scissors.",
+      "imageUrl": "https://picsum.photos/seed/scissors8/400/300",
+      "imageHint": "scissors"
+    }
+  ]
 }
